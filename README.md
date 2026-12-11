@@ -8,6 +8,8 @@
 
 作者：**宸铭视界 · 破壁小海马** ｜ 版本：2026-12（1211）
 
+**English summary** ｜ Family AI Literacy Roadmap — an open, parent-facing program in four stages (See → Set the Ruler → Hands-on → Put It in Writing), with 11 printable PDF tool cards. Free to download and print. No scoring, no ranking, no tutoring claims. License: CC BY-NC-SA 4.0 (non-commercial, attribution required).
+
 ---
 
 ## 这是什么
