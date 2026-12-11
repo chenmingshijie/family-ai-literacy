@@ -1,0 +1,16 @@
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.new
+
+# 办公软件临时文件
+*.swp
+.~lock.*
+
+# Python（站点脚本用）
+__pycache__/
+*.pyc
+.venv/

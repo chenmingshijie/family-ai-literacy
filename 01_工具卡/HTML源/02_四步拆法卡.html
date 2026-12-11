@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>第二站 立尺卡（A4 双面）</title>
+<style>
+  @page{size:A4;margin:0;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:#fff;font-family:“Noto Sans SC”,“Microsoft YaHei”,“PingFang SC”,Arial,sans-serif;color:#221B13;}
+  .sheet{width:210mm;height:297mm;padding:13mm 16mm 12mm;background:#FBF8F2;position:relative;overflow:hidden;page-break-after:always;}
+  .sheet.last{page-break-after:auto;}
+  .kc{font-size:8.2pt;letter-spacing:.04em;color:#B4551E;margin:0 0 2.4mm;}
+  .kc .r{float:right;color:#6E6459;letter-spacing:0;}
+  .hd{border-bottom:2.5px solid #B4551E;padding-bottom:4mm;margin-bottom:4.6mm;}
+  .hd h1{font-size:21pt;line-height:1.2;margin:0 0 1.8mm;font-weight:700;}
+  .hd p{font-size:9.4pt;line-height:1.6;margin:0;color:#6E6459;}
+  .hd p b{color:#B4551E;}
+  .step{display:flex;gap:4mm;padding:0 0 4mm;margin:0 0 4mm;border-bottom:1px solid #E3DACB;}
+  .step.laststep{border-bottom:none;margin-bottom:1mm;padding-bottom:2mm;}
+  .step .no{flex:0 0 8mm;font-size:20pt;font-weight:700;color:#B4551E;line-height:1.05;}
+  .step .sb{flex:1;min-width:0;}
+  .step h2{font-size:12.4pt;font-weight:700;margin:0 0 1.3mm;line-height:1.3;}
+  .step .d{font-size:9pt;line-height:1.62;color:#3A2F26;margin:0 0 1.1mm;}
+  .step .eg{font-size:8.6pt;line-height:1.62;color:#6E6459;margin:0;}
+  .step .eg b{color:#221B13;}
+  .band{background:#F4EEE3;border-left:2.5px solid #B4551E;padding:3mm 3.6mm;margin:4mm 0 4.6mm;font-size:9.1pt;line-height:1.7;color:#2C231B;}
+  .band .bt{color:#B4551E;font-weight:700;}
+  .band p{margin:0 0 1.4mm;}
+  .band p.lastp{margin:0;color:#6E6459;font-size:8.6pt;}
+  .wtitle{font-size:10pt;font-weight:700;margin:0 0 2.4mm;color:#B4551E;}
+  .wl{display:flex;align-items:flex-end;height:10.6mm;border-bottom:1px solid #CFC5B4;}
+  .wl .lb{flex:0 0 auto;font-size:8.9pt;padding-right:3mm;color:#221B13;line-height:1.4;}
+  .more{font-size:8.4pt;color:#6E6459;line-height:1.62;margin:3.4mm 0 0;padding:2.6mm 3mm;background:#FFFDF8;border:1px dashed #B9AF9E;}
+  .more b{color:#B4551E;}
+  .ft{position:absolute;left:16mm;right:16mm;bottom:8.5mm;border-top:1px solid #DAD1C3;padding-top:2.2mm;font-size:7.8pt;color:#6E6459;line-height:1.55;}
+  .ft .l{font-weight:700;color:#221B13;}
+  .ft .t{float:right;letter-spacing:.02em;}
+  /* 背面 */
+  .sec{margin:0 0 3.2mm;}
+  .sec .bar{display:flex;justify-content:space-between;align-items:baseline;background:#F4EEE3;border-left:2.5px solid #B4551E;padding:1.8mm 3mm;margin:0 0 2.4mm;}
+  .sec .bar .n{font-size:9.6pt;font-weight:700;color:#B4551E;letter-spacing:.02em;}
+  .sec .bar .when{font-size:8pt;color:#6E6459;}
+  .sec .tip{font-size:8.5pt;color:#6E6459;line-height:1.5;margin:0 0 1.5mm;}
+  .brow{display:flex;align-items:flex-end;height:8.6mm;border-bottom:1px solid #CFC5B4;margin:0 0 1.1mm;}
+  .brow .lb{flex:0 0 auto;font-size:8.7pt;padding-right:3mm;}
+  .sheet.last .hd{padding-bottom:3.2mm;margin-bottom:3.6mm;}
+  .dq{background:#FFFDF8;border:1px dashed #B9AF9E;border-left:2.5px solid #B4551E;padding:2.2mm 3mm;margin:0 0 3.2mm;}
+  .dq .dt{font-size:8.6pt;font-weight:700;color:#B4551E;margin:0 0 0.9mm;line-height:1.4;}
+  .dq .dt span{font-weight:400;color:#6E6459;font-size:7.7pt;}
+  .dq p.m{font-size:8.3pt;line-height:1.45;margin:0;color:#3A2F26;}
+  .dq p.m b{color:#B4551E;font-weight:700;}
+
+/* ==== 工具卡编号标识（统一） ==== */
+.cno{display:inline-block;font-style:normal;font-weight:700;font-size:7.4pt;color:#fff;
+     background:#A8431E;padding:1.5pt 4pt;border-radius:2pt;letter-spacing:.04em;
+     margin-right:3pt;vertical-align:1.6pt;line-height:1.15;}
+.cno2{display:inline-block;font-style:normal;font-weight:700;font-size:14pt;color:#fff;
+      background:#A8431E;padding:1.8pt 6pt;border-radius:3pt;margin-right:10pt;
+      vertical-align:1.5pt;line-height:1.1;}
+</style>
+</head>
+<body>
+
+<!-- ===== 正面 ===== -->
+<div class="sheet">
+  <p class="kc">「AI+未来教育」轻松陪娃用 AI · 第二站 · <b class="cno">02</b>四步拆法卡<span class="r">正面 01/02 · 与背面同一张纸</span></p>
+  <div class="hd">
+    <h1><b class="cno2">02</b>遇到任何说法，四步拆一遍</h1>
+    <p>先问<b>“它的本质是什么”</b>，而不是<b>“这是谁说的”</b>。</p>
+  </div>
+
+  <div class="step">
+    <div class="no">1</div>
+    <div class="sb">
+      <h2>它的本质是什么</h2>
+      <p class="d">把说法还原成它真正在讲的东西——不看措辞，看它到底在卖什么、在管什么。</p>
+      <p class="eg"><b>例：</b>红外拍照测「体内湿寒」——红外测的只是体表温度分布。</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="no">2</div>
+    <div class="sb">
+      <h2>证据是什么</h2>
+      <p class="d">支持这个结论的证据在哪里？够不够硬？——第二步最容易省，也最不该省。</p>
+      <p class="eg"><b>例：</b>隔着脂肪和肌肉，「体内」情况只能算极微弱的参考——测量依据站不住。</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="no">3</div>
+    <div class="sb">
+      <h2>谁在获利</h2>
+      <p class="d">这个说法指向什么？最后谁收钱？——不一定要找出坏人，但要看清这条链条。</p>
+      <p class="eg"><b>例：</b>结论指向卖疗程——靠信息差收割的商业模式。</p>
+    </div>
+  </div>
+
+  <div class="step laststep">
+    <div class="no">4</div>
+    <div class="sb">
+      <h2>换 AI 再问一遍</h2>
+      <p class="d">把说法原样丢给 AI，看它和专家怎么答。成本一分钟，换「看得穿」。</p>
+      <p class="eg"><b>例：</b>问「红外热成像能否检测体内湿寒」，答案与前三步相互印证。</p>
+    </div>
+  </div>
+
+  <div class="band">
+    <p><span class="bt">现在就试：</span>今天回家，找一个你最近听到的「说法」——保健品宣传、理财课广告、教育产品承诺都算——按上面四步拆一遍，写在下面。</p>
+    <p class="lastp">完成标准：能跟家人讲清三件事——它的本质是什么、证据在哪里、谁在获利。</p>
+  </div>
+
+  <p class="wtitle">我的练习记录</p>
+  <div class="wl"><span class="lb">这个说法是：</span></div>
+  <div class="wl"><span class="lb">① 它的本质：</span></div>
+  <div class="wl"><span class="lb">② 证据在哪里：</span></div>
+  <div class="wl"><span class="lb">③ 谁在获利：</span></div>
+  <div class="wl"><span class="lb">④ AI 怎么说：</span></div>
+
+  <div class="more">写不满没关系，翻到背面接着写。<b>背面是三段记录</b>：跟着讲师拆的那条、你自己拆的那条、回家再拆的那条——一张卡管三条。</div>
+
+  <div class="ft">
+    <span class="l">「AI+未来教育」轻松陪娃用 AI · 第二站 · <b class="cno">02</b>四步拆法卡</span>　·　宸铭视界 · 破壁小海马　·　正面<br>
+    遇到说法，别急着信，也别急着骂——拆开看。<span class="t">双面 01⇄02 · A4 · 100% · 长边翻 · ◎</span>
+  </div>
+</div>
+
+<!-- ===== 背面 ===== -->
+<div class="sheet last">
+  <p class="kc">「AI+未来教育」轻松陪娃用 AI · 第二站 · <b class="cno">02</b>四步拆法卡<span class="r">背面 02/02 · 与正面同一张纸</span></p>
+  <div class="hd">
+    <h1>一张卡，一场课，一次回家</h1>
+    <p>正面是方法，背面是你自己的记录。<b>一场 60 分钟，够拆三条</b>：跟着拆一条、自己拆一条、回家再拆一条。</p>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">A · 跟着讲师拆一条</span><span class="when">现场 · 前 20 分钟</span></div>
+    <p class="tip">讲师带拆「红外拍照测体内湿寒」。不要求写全，写两步也算——但第二步（证据）别跳。</p>
+    <div class="brow"><span class="lb">① 它的本质是什么</span></div>
+    <div class="brow"><span class="lb">② 证据在哪里（薄弱点）</span></div>
+    <div class="brow"><span class="lb">③ 谁在获利</span></div>
+    <div class="brow"><span class="lb">④ 换 AI 再问一遍，它怎么说</span></div>
+  </div>
+
+  <div class="dq">
+    <p class="dt">A′ · 同题对照 5 分钟　<span>讲师写两条微信，你不用动笔</span></p>
+    <p class="m">① 先看 AI 写的那条微信，我不评价。<br>② 关掉它，我用同一支笔再写一条——卡住就停在这。<br>③ 两条并排看：一样的地方在哪？不一样的地方在哪？</p>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">B · 我自己拆的那一条</span><span class="when">现场 · 分组实操 25 分钟</span></div>
+    <p class="tip">自己找一条真听过、真信过的说法。写完跟同桌对一遍，只问一句：“这条，我能跟家人讲清吗？”</p>
+    <div class="brow"><span class="lb">说法原句</span></div>
+    <div class="brow"><span class="lb">① 本质</span></div>
+    <div class="brow"><span class="lb">② 证据</span></div>
+    <div class="brow"><span class="lb">③ 谁在获利</span></div>
+    <div class="brow"><span class="lb">④ AI 怎么说</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">C · 回家再拆一条</span><span class="when">课后 · 一周内</span></div>
+    <p class="tip">这一条不是作业，是检验：拆得动家里的说法，这套方法才算长在你身上。</p>
+    <div class="brow"><span class="lb">家里那条说法是</span></div>
+    <div class="brow"><span class="lb">拆完我改了什么判断（一句话）</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">D · 一周后回来对一次</span><span class="when">自检 · 不用交</span></div>
+    <div class="brow"><span class="lb">我信得最久的一句老话</span></div>
+    <div class="brow"><span class="lb">谁在靠它吃饭</span></div>
+    <div class="brow"><span class="lb">这套四步里，我最容易忘的是第几步</span></div>
+  </div>
+
+  <div class="ft">
+    <span class="l">只拆说法，不拆人</span>——这是全课共同的规矩。<br>
+    <span class="l">「AI+未来教育」轻松陪娃用 AI · 第二站 · <b class="cno">02</b>四步拆法卡</span>　·　宸铭视界 · 破壁小海马　·　背面<span class="t">双面 02⇄01 · A4 · 100% · 长边翻 · ◎</span>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>第一站 家长一页纸（A4 打印版）</title>
+<style>
+  @page{size:A4;margin:0;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:#fff;font-family:“Noto Sans SC”,“Microsoft YaHei”,“PingFang SC”,Arial,sans-serif;color:#221B13;}
+  .sheet{
+    width:210mm;height:297mm;padding:13mm 16mm 12mm;background:#FBF8F2;
+    position:relative;overflow:hidden;page-break-after:always;
+  }
+  .sheet.last{page-break-after:auto;}
+  .kc{font-size:8.2pt;letter-spacing:.04em;color:#B4551E;margin:0 0 2.2mm;}
+  .hd{border-bottom:2.5px solid #B4551E;padding-bottom:4mm;margin-bottom:4mm;}
+  .hd h1{font-size:22pt;line-height:1.22;margin:0 0 2mm;letter-spacing:0.01em;font-weight:700;}
+  .hd p{font-size:9.5pt;line-height:1.6;margin:0;color:#6E6459;}
+  .lead{font-size:9.6pt;line-height:1.75;margin:0 0 4mm;color:#3A2F26;}
+  .lead b{color:#B4551E;}
+  .blk{display:flex;gap:4mm;margin:0 0 4mm;align-items:flex-start;}
+  .num{flex:0 0 9mm;height:9mm;border-radius:50%;background:#B4551E;color:#FFF8F0;font-size:12pt;font-weight:700;display:flex;align-items:center;justify-content:center;}
+  .bd{flex:1;min-width:0;}
+  .bd h2{font-size:12.5pt;line-height:1.35;margin:0 0 1.3mm;font-weight:700;}
+  .bd .why{font-size:8.8pt;line-height:1.7;margin:0 0 1.5mm;color:#6E6459;}
+  .todo{background:#F4EEE3;border-left:2.5px solid #B4551E;padding:2.2mm 3mm;font-size:9.2pt;line-height:1.7;color:#2C231B;}
+  .todo .tag{color:#B4551E;font-weight:700;}
+  .deal{border:1px solid #DAD1C3;border-radius:1.5mm;padding:2.6mm 3.2mm;margin:1.6mm 0 0;background:#FFFDF8;}
+  .deal .row{display:flex;gap:2mm;font-size:8.7pt;line-height:1.6;margin:0 0 1.1mm;}
+  .deal .k{flex:0 0 17mm;font-weight:700;color:#B4551E;}
+  .deal .v{flex:1;min-width:0;color:#3A2F26;}
+  .deal .last{margin-bottom:0;}
+  .myln{margin:3.6mm 0 0;padding:2.8mm 3.2mm 3.2mm;border:1px dashed #B9AF9E;background:#FFFDF8;}
+  .myln p{font-size:9pt;font-weight:700;margin:0 0 2mm;color:#221B13;}
+  .myln .l{height:9.4mm;border-bottom:1px solid #CFC5B4;}
+  .test{margin:4.4mm 0 0;border-top:1px dashed #DAD1C3;padding-top:3.2mm;}
+  .test h3{font-size:10pt;margin:0 0 1.4mm;font-weight:700;}
+  .test ol{margin:0;padding-left:5mm;font-size:8.9pt;line-height:1.8;color:#3A2F26;}
+  .test .hint{font-size:8.4pt;color:#6E6459;margin:1.4mm 0 0;line-height:1.6;}
+  .ft{position:absolute;left:16mm;right:16mm;bottom:9mm;border-top:1px solid #DAD1C3;padding-top:2.2mm;font-size:8pt;color:#6E6459;line-height:1.6;}
+  .ft .l{font-weight:700;color:#221B13;}
+.ft .t{float:right;letter-spacing:.02em;}
+  /* 纸条页 */
+  .tick{padding:13mm 13mm;}
+  .tick .hh{font-size:12pt;font-weight:700;margin:0 0 1.5mm;}
+  .tick .hs{font-size:8.4pt;color:#6E6459;margin:0 0 5mm;line-height:1.6;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6mm;height:236mm;}
+  .tcard{border:1px dashed #B9AF9E;border-radius:1.5mm;padding:5.5mm 5mm 5mm;background:#FFFDF8;height:100%;display:flex;flex-direction:column;}
+  .tcard .t1{font-size:9pt;font-weight:700;color:#B4551E;margin:0 0 2.4mm;}
+  .tcard .opt{font-size:9.4pt;line-height:2.1;color:#221B13;}
+  .tcard .line{font-size:8.4pt;color:#6E6459;margin:2.4mm 0 .8mm;}
+  .tcard .fill{border-bottom:1px solid #CFC5B4;height:6.5mm;}
+  .tcard .tiny{font-size:7.4pt;color:#8A8072;line-height:1.55;margin-top:auto;padding-top:3mm;}
+
+  .now{margin:0 0 3mm;padding:2mm 0 2mm 3mm;border-left:2.5px solid #B4551E;}
+  .now .nt{font-size:9.4pt;font-weight:700;margin:0 0 1.1mm;color:#221B13;}
+  .now p{font-size:9pt;line-height:1.58;margin:0;color:#3A2F26;}
+  .now p b{color:#B4551E;}
+  /*/* 版面压缩：新增一块之后仍须单面装下 */
+  .hd h1{font-size:21pt;line-height:1.2;}
+  .hd{padding-bottom:3mm;margin-bottom:3mm;}
+  .lead{font-size:9.3pt;line-height:1.62;margin-bottom:3mm;}
+  .blk{margin-bottom:3mm;}
+  .bd h2{font-size:12pt;margin-bottom:1.1mm;}
+  .bd .why{font-size:8.5pt;line-height:1.58;margin-bottom:1.3mm;}
+  .todo{padding:1.9mm 2.8mm;font-size:8.9pt;line-height:1.6;}
+  .deal .row{line-height:1.55;margin-bottom:1mm;}
+  .myln{margin:2.6mm 0 0;padding:2.2mm 3mm 3mm;}
+  .myln .l{height:7mm;}
+  .test{margin:3.2mm 0 0;padding-top:2.6mm;}
+  .test h3{font-size:9.6pt;}
+  .test ol{font-size:8.6pt;line-height:1.7;}
+  .test .hint{font-size:8.2pt;}
+  @media print{ .sheet{margin:0;box-shadow:none;} }
+
+/* ==== 立位页（反面）与填空 ==== */
+.blk2{font-weight:700;color:#B4551E;margin-left:2mm;letter-spacing:.02em;}
+.pos{padding:13mm 16mm 14mm;}
+.pos .q{margin:0 0 5.2mm;padding:0 0 3.2mm;border-bottom:1px solid #DDD5C7;}
+.pos .qt{font-size:11.2pt;font-weight:700;margin:0 0 1mm;color:#221B13;}
+.pos .qt i{font-style:normal;color:#B4551E;margin-right:2.4mm;}
+.pos .qt span{font-size:8pt;font-weight:400;color:#8A8072;margin-left:2mm;}
+.pos .qs{font-size:8.7pt;line-height:1.66;color:#6E6459;margin:0 0 1.8mm;}
+.pos .op{font-size:9pt;line-height:1.9;color:#3A2F26;}
+.pos .op u{text-decoration:none;border-bottom:1px solid #CFC5B4;display:inline-block;min-width:18mm;}
+.pos .go{margin:4.4mm 0 0;background:#F4EEE3;border-left:2.5px solid #B4551E;padding:2.8mm 3.2mm 3mm;}
+.pos .go h3{font-size:9.6pt;margin:0 0 1.6mm;font-weight:700;color:#221B13;}
+.pos .go p{font-size:8.9pt;line-height:1.68;margin:0 0 1.6mm;color:#2C231B;}
+.pos .go p:last-child{margin-bottom:0;}
+.pos .go b{color:#B4551E;}
+.pos .after{margin-top:4mm;font-size:8.7pt;line-height:1.72;color:#6E6459;border-top:1px dashed #DAD1C3;padding-top:2.8mm;}
+.pos .after b{color:#221B13;}
+
+/* ==== 工具卡编号标识（统一） ==== */
+.cno{display:inline-block;font-style:normal;font-weight:700;font-size:7.4pt;color:#fff;
+     background:#A8431E;padding:1.5pt 4pt;border-radius:2pt;letter-spacing:.04em;
+     margin-right:3pt;vertical-align:1.6pt;line-height:1.15;}
+.cno2{display:inline-block;font-style:normal;font-weight:700;font-size:14pt;color:#fff;
+      background:#A8431E;padding:1.8pt 6pt;border-radius:3pt;margin-right:10pt;
+      vertical-align:1.5pt;line-height:1.1;}
+</style>
+</head>
+<body>
+
+<!-- ===== 第 1 页：家长一页纸 ===== -->
+<div class="sheet">
+  <p class="kc">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · <b class="cno">01</b>家长一页纸</p>
+  <div class="hd">
+    <h1><b class="cno2">01</b>今晚少操一件心的三件事</h1>
+    <p>你不用学 AI，只要做三件不用学的事；不用买设备，今晚就能开始。</p>
+  </div>
+
+  <p class="lead">AI 已经进了孩子的书房。多数家长的第一反应是“管住它”——先别管。<b>这三件事，比装监控、比讲道理都有用。</b>它们都不需要你和孩子辩论，只需要你做一次、再说一句。</p>
+
+  <div class="now">
+    <p class="nt">先看一件正在发生的事</p>
+    <p>一、<b>AI 已经能写完一份挑不出错的作业。</b>这不是预测，是已经发生。</p>
+    <p>二、你这周收到的作业里，有多少是他关掉 AI 还能重做一遍的？</p>
+    <p>三、今晚挑一道，关掉 AI 再写一遍。</p>
+  </div>
+
+  <div class="blk">
+    <div class="num">1</div>
+    <div class="bd">
+      <h2>挑一道题，关掉 AI 再做一遍</h2>
+      <p class="why">孩子用 AI 做完的作业，看上去都会；关掉 AI 再做一遍，才知道哪些是真会。这不是防作弊，是让“会”有证据——他卡在哪一步，你就知道该帮他哪一步。</p>
+      <div class="todo"><span class="tag">今晚怎么做：</span>从今天的作业里挑一道（别挑最难的），说一句“这道题你关掉 AI 再写一遍，我想看看”。<b>不评分、不比较、不说“这么简单都不会”</b>，只看他停在哪。</div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <div class="num">2</div>
+    <div class="bd">
+      <h2>睡前十分钟，先问开心，不问分数</h2>
+      <p class="why">孩子不跟你说，多半不是没事，是说了也没人接。接住一次，他才会说第二次。这十分钟不解决问题，只做一件事：让“跟家长说”这件事，重新变得值得。</p>
+      <div class="todo"><span class="tag">今晚怎么做：</span>他讲，你听。<b>不纠正、不总结、不转到学习上</b>。只回一句“后来呢”“那你当时怎么想”。他说得越没逻辑，你越别打断——你先接住，逻辑以后再说。</div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <div class="num">3</div>
+    <div class="bd">
+      <h2>四条约定，写下来、全家签字、贴墙上</h2>
+      <p class="why">写在纸上、签了名、贴在墙上，它就变成“家里的事”，而不是“你说的事”。<b>规矩对孩子的效力，取决于你是不是也遵守。</b></p>
+      <div class="deal">
+        <div class="row"><div class="k">一 · 不装</div><div class="v">虚拟伴侣、虚拟亲属那一类应用，家里任何设备都不装——<b>包括你的</b>。</div></div>
+        <div class="row"><div class="k">二 · 可见</div><div class="v">用 AI 做什么，晚饭时说一句；看到了什么，<b>不当把柄</b>。</div></div>
+        <div class="row"><div class="k">三 · 限时</div><div class="v">全家一个断屏时间（比如 22:30）；连续用一小时，提醒一次。</div></div>
+        <div class="row last"><div class="k">四 · 有人接</div><div class="v">孩子有事找你，<b>当天回应，不过夜</b>；他聊的“没用”的事，也算数。</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="myln">
+    <p>我家这一周，先做这一件（自己写，别抄）：</p>
+    <div class="l"></div>
+    <div class="l"></div>
+  </div>
+
+  <div class="test">
+    <h3>先数三个数（只给自己看，不用交）</h3>
+    <ol>
+      <li>这周因为手机／平板／AI，吵过几次？<b class="blk2">____ 次</b></li>
+      <li>这周他正眼跟你说话、超过三分钟的，有几次？<b class="blk2">____ 次</b></li>
+      <li>家里有没有一条写下来、全家签过字的约定？<b class="blk2">□ 有　/　□ 没有</b></li>
+    </ol>
+    <p class="hint">前两个都填 0 的——不是太平，是已经断联。第三个答"没有"的，第 3 站会从零开始。</p>
+  </div>
+
+  <div class="ft">
+    <span class="l">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · <b class="cno">01</b>家长一页纸</span>　·　宸铭视界 · 破壁小海马<span class="t">双面 01/02 · A4 · 100% · 长边翻</span><br>
+    这三件事为什么有效，来听一场 60 分钟，现场拆给你看。
+  </div>
+</div>
+
+<!-- ===== 第 2 页（反面）：立位四问 ===== -->
+<div class="sheet pos">
+  <p class="kc">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · <b class="cno">01</b>家长一页纸 · 反面</p>
+  <div class="hd">
+    <h1>先看清这个家，现在在什么位置</h1>
+    <p>四个问题，只给你自己看：不用交，不用回答任何人，也不要替孩子填。</p>
+  </div>
+
+  <p class="lead">规矩能不能立住，不取决于话说得多好，取决于<b>你站在什么位置上说话</b>。这四问量的是位置，不是孩子。</p>
+
+  <div class="q">
+    <p class="qt"><i>一</i>谁在给</p>
+    <p class="qs">这个家的钱、住、学费，主要谁在给？那份供给，你一个人能不能停？</p>
+    <p class="op">能停 <u></u>　要两个人一起才能停 <u></u>　停不了（我停了，有人会补上） <u></u></p>
+  </div>
+
+  <div class="q">
+    <p class="qt"><i>二</i>他手里有什么<span>可多选，也可以空着</span></p>
+    <p class="qs">他不顺的时候，用什么让你让步？</p>
+    <p class="op">吵、摔门　　不说话、关房门　　不吃饭　　不去上学　　说要走　　伤害自己　　只是不理你、一直盯着屏幕<br>最常用的那一招：<u style="min-width:52mm;"></u></p>
+  </div>
+
+  <div class="q">
+    <p class="qt"><i>三</i>你能扛到第几天</p>
+    <p class="qs">他真那么做，你能扛到第几天？到第几天，你会松口？</p>
+    <p class="op">我能扛 <u style="min-width:14mm;"></u> 天；到第 <u style="min-width:14mm;"></u> 天，我会让步。</p>
+  </div>
+
+  <div class="q">
+    <p class="qt"><i>四</i>你自己守不守</p>
+    <p class="qs">这周有没有一次，规矩只对他、没对你？举一件就够。</p>
+    <p class="op"><u style="min-width:100%;"></u><br><u style="min-width:100%;"></u></p>
+  </div>
+
+  <div class="go">
+    <h3>填完，照着下面走（不用给老师看）</h3>
+    <p><b>第一题答"停不了"</b>——先把"谁能停"谈成一个说法，再谈规矩。这一条不解决，后面写什么都撑不过三周。</p>
+    <p><b>第二题圈了"伤害自己""不去上学""说要走"</b>——这套方法先放下。先找学校心理老师，或挂儿童青少年门诊；出现伤害自己的行为，立刻打 120 或 110，不要等下一次课。</p>
+    <p><b>都不是</b>——正常往下走：第 2 站造尺，第 3 站再谈约定。</p>
+  </div>
+
+  <p class="after">这一面填完，和正面那行"我家这一周，先做这一件"一起收着。<b>三个月后重填一次</b>，两页并排看——位置变了没有，一眼就看得出来；没变，说明这三个月改的多是说法，不是结构。</p>
+
+  <div class="ft">
+    <span class="l">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · <b class="cno">01</b>家长一页纸 · 反面</span>　·　宸铭视界 · 破壁小海马<span class="t">双面 01/02 · A4 · 100% · 长边翻</span><br>
+    这一面不交、不留档、不当任何评价依据；填完自己收着。<br>
+    非临床心理测评，无诊断效力；涉及自伤或安全风险，请立即寻求专业帮助。
+  </div>
+</div>
+
+<!-- ===== 第 3 页：下一步纸条（四联，可裁剪） ===== -->
+<div class="sheet tick last">
+  <p class="kc">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · 下一步纸条</p>
+  <p class="hh">下一步（裁开，一人一张）</p>
+  <p class="hs">这张纸条上不写孩子的名字，也不评价任何人。勾完交给现场老师即可；不交也没关系。</p>
+
+  <div class="grid">
+    <div class="tcard">
+      <p class="t1">下一步，我自己定</p>
+      <div class="opt">□ 继续往下走</div>
+      <div class="opt">□ 先停一停</div>
+      <div class="opt">□ 就到这里</div>
+      <p class="line">我还想参加（可多选）</p>
+      <div class="opt">□ 三次半场　□ 六讲</div>
+      <p class="line">怎么称呼我</p>
+      <div class="fill"></div>
+      <p class="line">联系方式（可不填，仅用于通知，不做其他用途）</p>
+      <div class="fill"></div>
+      <p class="line">我最想问的一件事（可写可不写，现场问）</p>
+      <div class="fill"></div>
+      <p class="tiny">选“就到这里”的家长，之后不会再收到任何消息。</p>
+    </div>
+
+    <div class="tcard">
+      <p class="t1">下一步，我自己定</p>
+      <div class="opt">□ 继续往下走</div>
+      <div class="opt">□ 先停一停</div>
+      <div class="opt">□ 就到这里</div>
+      <p class="line">我还想参加（可多选）</p>
+      <div class="opt">□ 三次半场　□ 六讲</div>
+      <p class="line">怎么称呼我</p>
+      <div class="fill"></div>
+      <p class="line">联系方式（可不填，仅用于通知，不做其他用途）</p>
+      <div class="fill"></div>
+      <p class="line">我最想问的一件事（可写可不写，现场问）</p>
+      <div class="fill"></div>
+      <p class="tiny">选“就到这里”的家长，之后不会再收到任何消息。</p>
+    </div>
+
+    <div class="tcard">
+      <p class="t1">下一步，我自己定</p>
+      <div class="opt">□ 继续往下走</div>
+      <div class="opt">□ 先停一停</div>
+      <div class="opt">□ 就到这里</div>
+      <p class="line">我还想参加（可多选）</p>
+      <div class="opt">□ 三次半场　□ 六讲</div>
+      <p class="line">怎么称呼我</p>
+      <div class="fill"></div>
+      <p class="line">联系方式（可不填，仅用于通知，不做其他用途）</p>
+      <div class="fill"></div>
+      <p class="line">我最想问的一件事（可写可不写，现场问）</p>
+      <div class="fill"></div>
+      <p class="tiny">选“就到这里”的家长，之后不会再收到任何消息。</p>
+    </div>
+
+    <div class="tcard">
+      <p class="t1">下一步，我自己定</p>
+      <div class="opt">□ 继续往下走</div>
+      <div class="opt">□ 先停一停</div>
+      <div class="opt">□ 就到这里</div>
+      <p class="line">我还想参加（可多选）</p>
+      <div class="opt">□ 三次半场　□ 六讲</div>
+      <p class="line">怎么称呼我</p>
+      <div class="fill"></div>
+      <p class="line">联系方式（可不填，仅用于通知，不做其他用途）</p>
+      <div class="fill"></div>
+      <p class="line">我最想问的一件事（可写可不写，现场问）</p>
+      <div class="fill"></div>
+      <p class="tiny">选“就到这里”的家长，之后不会再收到任何消息。</p>
+    </div>
+  </div>
+
+  <div class="ft">
+    <span class="l">「AI+未来教育」轻松陪娃用 AI · 第一站 看见 · 下一步纸条</span>　·　宸铭视界 · 破壁小海马<span class="t">单面 · A4 · 100% · 一页裁 4 张</span><br>
+    按到场人数加印本页；与前一页不同一张纸，可单独复印。
+  </div>
+</div>
+
+</body>
+</html>

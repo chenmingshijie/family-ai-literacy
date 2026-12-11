@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>第四站 家庭四约卡 A4 双面</title>
+<style>
+  @page{size:A4;margin:0;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:#fff;font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",Arial,sans-serif;color:#221B13;}
+  .sheet{
+    width:210mm;height:297mm;padding:12mm 16mm 10mm;background:#FBF8F2;
+    position:relative;overflow:hidden;page-break-after:always;
+    display:flex;flex-direction:column;
+  }
+  .sheet.last{page-break-after:auto;}
+  .sheet>*{flex-shrink:0;}
+  .kc{display:flex;justify-content:space-between;align-items:baseline;
+      font-size:8.2pt;letter-spacing:.03em;color:#B4551E;margin:0 0 2.4mm;}
+  .kc .side{color:#6E6459;letter-spacing:0;font-size:7.8pt;}
+  .hd{border-bottom:2.5px solid #B4551E;padding-bottom:2.8mm;margin-bottom:2.8mm;}
+  .hd h1{font-size:20pt;line-height:1.22;margin:0 0 1.6mm;font-weight:700;}
+  .hd p{font-size:9.2pt;line-height:1.55;margin:0;color:#6E6459;}
+  .hd p b{color:#B4551E;}
+  .rule{display:flex;gap:3.4mm;padding:0 0 1.5mm;margin:0 0 1.5mm;border-bottom:1px solid #E3DACB}
+  .rule .tag{flex:0 0 25mm;}
+  .rule .tag .rn{font-size:9.4pt;font-weight:700;color:#B4551E;line-height:1.3;}
+  .rule .tag .rt{font-size:7.6pt;color:#6E6459;line-height:1.42;margin-top:0.8mm;}
+  .rule .rb{flex:1;min-width:0;}
+  .rule .what{font-size:8.8pt;line-height:1.55;color:#3A2F26;margin:0 0 1mm;}
+  .rule .bad{font-size:8pt;line-height:1.5;color:#8A8072;margin:0 0 1.2mm;}
+  .rule .bad i{font-style:normal;text-decoration:line-through;}
+  .wl{position:relative;height:11.4mm;border-bottom:1px solid #CFC5B4;margin:0 0 1mm}
+  .wl .lb{position:absolute;left:0;top:1.4mm;font-size:8.2pt;color:#B4551E;line-height:1.3;}
+  .check{font-size:8pt;color:#6E6459;margin:1mm 0 0;}
+  .sign{margin:1.6mm 0 0;border:1px dashed #B9AF9E;background:#FFFDF8;padding:2.8mm 3.2mm 3mm;}
+  .sign .st{font-size:8.6pt;font-weight:700;margin:0 0 2mm;}
+  .sign .row{display:flex;gap:4mm;}
+  .sign .cell{flex:1;min-width:0;position:relative;height:11.8mm;border-bottom:1px solid #CFC5B4;}
+  .sign .cell span{position:absolute;left:0;top:1.2mm;font-size:7.4pt;color:#8A8072;}
+  .sign .note{font-size:7.4pt;color:#6E6459;line-height:1.5;margin:2mm 0 0;}
+  .ft{margin-top:auto;border-top:1px solid #DAD1C3;padding-top:2mm;font-size:7.6pt;color:#6E6459;line-height:1.55;}
+  .ft .l{font-weight:700;color:#221B13;}
+  .ft .rl{display:flex;justify-content:space-between;gap:5mm;}
+  .ft .rl .t{white-space:nowrap;}
+  /* 背面 */
+  .sec{margin:0 0 3.4mm;}
+  .sec .bar{display:flex;justify-content:space-between;align-items:baseline;background:#F4EEE3;border-left:2.5px solid #B4551E;padding:1.6mm 3mm;margin:0 0 2mm;}
+  .sec .bar .n{font-size:9.4pt;font-weight:700;color:#B4551E;}
+  .sec .bar .when{font-size:7.6pt;color:#6E6459;}
+  .sec .tip{font-size:8.2pt;color:#6E6459;line-height:1.55;margin:0 0 1.4mm;}
+  .sec .tip b{color:#B4551E;}
+  .brow{position:relative;height:11.8mm;border-bottom:1px solid #CFC5B4;margin:0 0 1.4mm;}
+  .brow .lb{position:absolute;left:0;top:1.2mm;font-size:8.4pt;line-height:1.3;}
+  .step{display:flex;gap:3mm;padding:1.2mm 0 0;border-top:1px solid #EFE6D8;}
+  .step .no{flex:0 0 8mm;font-size:11pt;font-weight:700;color:#B4551E;line-height:1.15;}
+  .step .bd{flex:1;min-width:0;}
+  .step .nm{font-size:9pt;font-weight:700;line-height:1.3;}
+  .step .pt{font-size:7.8pt;color:#6E6459;line-height:1.5;margin:0;}
+  .step .line{height:12.4mm;border-bottom:1px solid #CFC5B4;margin:0.8mm 0 0;}
+  .step .line .lb2{font-size:7.4pt;color:#8A8072;line-height:1.3;padding-top:1mm;display:block;}
+
+/* ==== 工具卡编号标识（统一） ==== */
+.cno{display:inline-block;font-style:normal;font-weight:700;font-size:7.4pt;color:#fff;
+     background:#A8431E;padding:1.5pt 4pt;border-radius:2pt;letter-spacing:.04em;
+     margin-right:3pt;vertical-align:1.6pt;line-height:1.15;}
+.cno2{display:inline-block;font-style:normal;font-weight:700;font-size:14pt;color:#fff;
+      background:#A8431E;padding:1.8pt 6pt;border-radius:3pt;margin-right:10pt;
+      vertical-align:1.5pt;line-height:1.1;}
+
+/* 三·限时下面的三个小格 */
+.g3lb{font-size:8pt;color:#B4551E;margin:2.4mm 0 0;}
+.wl2{position:relative;font-size:8.8mm;line-height:1.08;margin:0 0 1mm;border-bottom:1px solid #CFC5B4;}
+.wl2 .lb{position:absolute;left:0;top:0.2mm;font-size:8.2pt;color:#B4551E;line-height:1.3;}
+.wl2.brk{font-size:8.8mm;}
+.brkb{position:absolute;right:0;top:2.6mm;font-size:8pt;color:#6B6157;letter-spacing:.02em;}
+.wl3{font-size:7.4mm;line-height:1.06;margin:0 0 1mm;border-bottom:1px solid #CFC5B4;}
+
+.brk{height:8.2mm;margin:2mm 0 0;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.2mm;margin:1.4mm 0 0;}
+.gc2{position:relative;font-size:9.6mm;line-height:1.06;margin:0;border-bottom:1px solid #CFC5B4;}
+.g3 .gc{position:relative;height:11mm;border-bottom:1px solid #CFC5B4;}
+.g3 span.gl{position:absolute;left:0;top:1.6mm;font-size:7.2pt;color:#8A8072;line-height:1.3;}
+.g3 .gc span.gb{position:absolute;left:0;bottom:1.2mm;font-size:8.2pt;color:#B4551E;letter-spacing:.02em;}
+</style>
+</head>
+<body>
+
+<!-- ===== 正面：四条约定（第三站当堂写，签字上墙） ===== -->
+<div class="sheet">
+  <div class="kc"><span>「AI+未来教育」轻松陪娃用 AI · <b class="cno">04</b>家庭四约卡</span><span class="side">第三站半场 · 正面 · 当堂写，签字上墙</span></div>
+  <div class="hd">
+    <h1><b class="cno2">04</b>四条约定：写下来、签字、贴墙</h1>
+    <p><b>下面四条只写“我家的写法”，不许抄</b>——抄来的规矩，回家第一条就废。</p>
+  </div>
+
+  <div class="rule">
+    <div class="tag"><div class="rn">一 · 不装</div><div class="rt">管设备<br>不管孩子</div></div>
+    <div class="rb">
+      <p class="what">虚拟伴侣、虚拟亲属那一类应用，家里任何设备都不装——包括家里大人和老人的手机。</p>
+      <p class="bad">容易写成：<i>不许玩那些乱七八糟的</i></p>
+      <p class="wl2"><span class="lb">我家这一条：</span>&nbsp;</p>
+      <p class="wl2"><span class="lb">断点　周几＋钟点＋哪种断：</span>&nbsp;</p>
+      <p class="check">□ 写在“任何设备”上，没有只写孩子</p>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="tag"><div class="rn">二 · 可见</div><div class="rt">说一句<br>不当把柄</div></div>
+    <div class="rb">
+      <p class="what">用 AI 做什么，晚饭时说一句；看到了什么，不翻旧账、不当把柄。</p>
+      <p class="bad">容易写成：<i>手机拿来我看看</i></p>
+      <p class="wl2"><span class="lb">我家这一条：</span>&nbsp;</p>
+      <p class="wl2"><span class="lb">断点　周几＋钟点＋哪种断：</span>&nbsp;</p>
+      <p class="check">□ 写了“不当把柄”，也写了什么时候说</p>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="tag"><div class="rn">三 · 限时</div><div class="rt">全家一起<br>不是只管孩子</div></div>
+    <div class="rb">
+      <p class="what">全家一个断屏时间（几点几分），手机放客厅；连续用一小时，谁都得停一次。</p>
+      <p class="bad">容易写成：<i>少玩点手机</i></p>
+      <p class="g3lb">我家这一条，拆成三格填：</p>
+      <div class="g3">
+        <p class="gc2"><span class="gl">断屏钟点　如 20:30</span>&nbsp;</p>
+        <p class="gc2"><span class="gl">手机放哪儿　如 客厅抽屉</span>&nbsp;</p>
+        <p class="gc2"><span class="gl">连用多久停一次　分钟</span>&nbsp;</p>
+      </div>
+      <p class="wl2 brk"><span class="lb">本周断点　周几＋钟点：</span><span class="brkb">□没开始　□没做完　□没记</span>&nbsp;</p>
+      <p class="check">□ 三个格都填了，断点三样齐，且家长也在里面</p>
+    </div>
+  </div>
+
+  <div class="rule" style="border-bottom:none;padding-bottom:1mm;">
+    <div class="tag"><div class="rn">四 · 有人接</div><div class="rt">接住一次<br>他才说第二次</div></div>
+    <div class="rb">
+      <p class="what">你有事找我，我当天回、不过夜；你说的事，我先不评价。</p>
+      <p class="bad">容易写成：<i>有事跟妈说</i></p>
+      <p class="wl2"><span class="lb">我家这一条：</span>&nbsp;</p>
+      <p class="wl2"><span class="lb">断点　周几＋钟点＋哪种断：</span>&nbsp;</p>
+      <p class="check">□ 写了“当天回”，也写了做不到时怎么补</p>
+    </div>
+  </div>
+
+  <div style="border:1px solid #E3DACB;background:#FFFDF8;padding:2.2mm 3mm;margin:1.6mm 0 0;">
+    <p style="font-size:8.4pt;font-weight:700;margin:0 0 0.9mm;">怎么算做到：四个 R 过一遍，<span style="color:#B4551E;">漏一个就不是后果，是惩罚</span></p>
+    <p style="font-size:7.6pt;line-height:1.5;margin:0;color:#3A2F26;">
+      <b style="color:#B4551E;">相关</b> 只跟这件事有关　<b style="color:#B4551E;">尊重</b> 不羞辱、不当众念　<b style="color:#B4551E;">合理</b> 不加码（不写“停一个月”）　<b style="color:#B4551E;">提前说好</b> 先讲过，不临时宣布
+    </p>
+    <p style="font-size:7.6pt;line-height:1.5;margin:0.8mm 0 0;color:#3A2F26;">
+      真没做到时：<b>只让结果发生</b>，不替他补、不说“我早就说过”，只说一句“我敢肯定这挺难受”。<span style="color:#6E6459;">（说了“我早就说过”，后果就变成了惩罚。）</span>
+    </p>
+    <p style="font-size:7.4pt;line-height:1.45;margin:0.8mm 0 0;color:#6E6459;">
+      这一格管三处：<b style="color:#3A2F26;">05</b> 打卡断了从这儿接；<b style="color:#3A2F26;">08</b> 家规照这四个 R 写；<b style="color:#3A2F26;">11</b> 章程改条款前先过一遍。
+    </p>
+  </div>
+
+  <div class="sign">
+    <p class="st">全家签字（签了才算数；孩子不在场就先签家长，回家补签）</p>
+    <div class="row">
+      <div class="cell"><span>家长一</span></div>
+      <div class="cell"><span>家长二</span></div>
+      <div class="cell"><span>孩子</span></div>
+      <div class="cell"><span>其他家人</span></div>
+    </div>
+    <p class="note">贴墙日期：______ 年 ____ 月 ____ 日　　　贴在哪儿：____________（冰箱、玄关、书桌前的墙——看得见才算数）</p>
+  </div>
+
+  <div class="ft">
+    <div><span class="l">四条写完，只问四句</span>：这条几点？多久？谁提醒？做不到的时候，我只做什么？</div>
+    <div class="rl"><span><span class="l">04 家庭四约卡</span>　·　宸铭视界 · 破壁小海马　·　正面</span><span class="t">A4 · 100% 无缩放 · 双面 01⇄02 · 长边翻</span></div>
+    <div><span class="l">家长自存</span> · 课堂只做口头回顾 · 不收原件　｜　拿走这张卡，第 4 讲再带回原卡做复盘</div>
+  </div>
+</div>
+
+<!-- ===== 背面：情绪教练五步法复战记录（第 4 讲带原卡回来） ===== -->
+<div class="sheet last">
+  <div class="kc"><span>「AI+未来教育」轻松陪娃用 AI · <b class="cno">04</b>家庭四约卡</span><span class="side">第 4 讲 · 背面 · 带原卡回来，只做复盘</span></div>
+  <div class="hd">
+    <h1>情绪教练五步法：孩子上头的那一次</h1>
+    <p><b>先接住情绪，再谈事情。</b>四约管的是“我家立了什么规矩”，这一页管的是“出事那一刻你怎么做”。</p>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">先写清发生了什么</span><span class="when">一句事实，不写评价</span></div>
+    <p class="tip">几点、什么事、他说的第一句话。不写“他又不听话了”——那是评价，复盘时看不出哪一步该改。</p>
+    <div class="brow"><span class="lb">这一次：时间 / 什么事</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">五步，一步一步记：我怎么做的</span><span class="when">没做到也照实写</span></div>
+
+    <div class="step">
+      <div class="no">1</div>
+      <div class="bd">
+        <p class="nm">觉察：先看见我自己</p>
+        <p class="pt">我有没有上火？我说话变快、声音变大，就是上头了——<b>自己上头先离场 20 秒</b>。</p>
+        <div class="line"><span class="lb2">我当时身体或声音的反应</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="no">2</div>
+      <div class="bd">
+        <p class="nm">命名：帮他把情绪说出来</p>
+        <p class="pt">“你是不是觉得很憋屈／很没面子／很委屈”——<b>说出情绪本身，不是评价事情对错</b>。</p>
+        <p class="pt">不确定是哪一种就问：<b>“会不会是……？”</b>——他说“不对”却笑了、松下来了，那就是这一种。</p>
+        <div class="line"><span class="lb2">我说的那一句（原话）</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="no">3</div>
+      <div class="bd">
+        <p class="nm">先接后讲：先接住，再讲事</p>
+        <p class="pt">先让他把话说完，<b>不打断、不纠正、不给方案</b>；认同感受不等于认同做法。</p>
+        <div class="line"><span class="lb2">我有没有抢话／打断（写“打断了，在第几句”）</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="no">4</div>
+      <div class="bd">
+        <p class="nm">等待 20 分钟：情绪没下来，讲了也白讲</p>
+        <p class="pt">道理要等情绪落下来再讲；这 20 分钟里<b>不讲道理、不追问、不冷战</b>，各做各的事。</p>
+        <div class="line"><span class="lb2">我等了多久／我提前讲了什么</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="no">5</div>
+      <div class="bd">
+        <p class="nm">事后复盘：平静后一起回看</p>
+        <p class="pt">问“下次碰到这种事，我们各自改哪一步”——<b>只改一步，改多了等于没改</b>。</p>
+        <p class="pt" style="margin-top:1.2mm"><b>改之前先判一种</b>：☐ 求关注（只有被看见才安心）　☐ 争权力（只有我说了算）　☐ 心里受伤（我也让你难受）　☐ 觉得自己不行（反正做不好）——判成“态度问题”就只会加压。</p>
+        <div class="line"><span class="lb2">复盘时他说的一句话</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="bar"><span class="n">收尾：下次改一句</span><span class="when">只改一个字也要写</span></div>
+    <div class="brow"><span class="lb">下次我准备改的那一句（换成什么说法）</span></div>
+  </div>
+
+  <div class="ft">
+    <div><span class="l">先接住情绪，再谈事情</span>——这五步不用全做到，做到一步就算没白来。</div>
+    <div class="rl"><span><span class="l">04 家庭四约卡</span>　·　宸铭视界 · 破壁小海马　·　背面</span><span class="t">A4 · 100% 无缩放 · 双面 02⇄01 · 长边翻</span></div>
+    <div><span class="l">家长自存</span> · 课堂只做口头回顾 · 不收原件　｜　四约四条不用重写，这张背面只记实战</div>
+  </div>
+</div>
+
+</body>
+</html>
