@@ -8,6 +8,13 @@
 
 作者：**宸铭视界 · 破壁小海马** ｜ 版本：2026-12（1211）
 
+> **两处都能下**
+>
+> · Gitee：https://gitee.com/chenmingshijie/family-ai-literacy
+> · GitHub：https://github.com/chenmingshijie/family-ai-literacy
+>
+> 配套：[家庭博弈学 · 十张工具卡](https://github.com/chenmingshijie/family-game-theory) ｜ [Gitee 镜像](https://gitee.com/chenmingshijie/family-game-theory)
+
 **English summary** ｜ Family AI Literacy Roadmap — an open, parent-facing program in four stages (See → Set the Ruler → Hands-on → Put It in Writing), with 11 printable PDF tool cards. Free to download and print. No scoring, no ranking, no tutoring claims. License: CC BY-NC-SA 4.0 (non-commercial, attribution required).
 
 ---
