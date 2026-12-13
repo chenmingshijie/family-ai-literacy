@@ -1,0 +1,96 @@
+/* 家庭 AI 素养形成路线图 · 工具卡 FL 共用样式（打印优先 A4）
+   规则：能勾的不写；只有"我家这一条"留一行手写。 */
+:root{
+  --ink:#1C1F1D; --ink2:#39413D; --grey:#66716B; --grey2:#93A099;
+  --accent:#2F5D50; --red:#8C3A2E; --line:#C6D2C9; --line2:#E2EAE4;
+  --bg:#F6F7F2; --card:#FBFCF7; --fill:#EDF2EC;
+  --song:"SimSun","STSong",serif;
+  --hei:"SimHei","STHeiti",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg)}
+body{font-family:var(--song);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+.sheet{width:210mm;height:296mm;margin:0 auto;background:var(--bg);
+       padding:9mm 13mm 7mm;display:flex;flex-direction:column;overflow:hidden}
+.sheet + .sheet{page-break-before:always}
+
+.eyebrow{display:flex;justify-content:space-between;align-items:baseline;
+         font-size:7.2pt;color:var(--grey2);letter-spacing:.05em;
+         border-bottom:.6pt solid var(--line);padding-bottom:1.6mm;flex:0 0 auto}
+.eyebrow b{color:var(--accent);font-weight:400;letter-spacing:.1em}
+
+.head{padding:3mm 0 0;flex:0 0 auto}
+.cardno{font-size:7.2pt;color:var(--accent);letter-spacing:.24em}
+h1{font-size:20pt;line-height:1.26;margin-top:.6mm}
+h1,.bt,.sech .t,th,td.b,b,strong,.row b,.kick p{font-family:var(--hei);font-weight:400;letter-spacing:.01em}
+h1{letter-spacing:.06em}
+.sub{font-size:8.4pt;color:var(--grey);margin-top:1.4mm;line-height:1.5}
+.lead{font-size:9pt;margin-top:1.8mm;line-height:1.5;color:var(--ink2)}
+.lead em,.red{font-style:normal;color:var(--accent)}
+
+.sec{margin-top:3.2mm;flex:0 0 auto}
+.sech{display:flex;align-items:baseline;gap:2mm;border-bottom:.5pt solid var(--line2);padding-bottom:1mm}
+.sech .n{font-size:7.4pt;color:var(--accent);letter-spacing:.14em;flex:0 0 auto}
+.sech .t{font-size:9.4pt;letter-spacing:.02em}
+.sech .r{margin-left:auto;font-size:7pt;color:var(--grey2);flex:0 0 auto}
+.shint{font-size:7.2pt;color:var(--grey);margin-top:1.2mm;line-height:1.45}
+
+.rows{margin-top:1.4mm}
+.row{display:flex;gap:2.4mm;align-items:baseline;padding:1.15mm 0;
+     border-bottom:.4pt dotted var(--line2);font-size:7.8pt;line-height:1.42}
+.row .c{color:var(--grey);flex:0 0 auto;font-size:7.4pt}
+.row .k{margin-left:auto;color:var(--accent);font-size:7pt;flex:0 0 auto;white-space:nowrap}
+.row .q{color:var(--grey2);font-size:6.9pt}
+.tick{margin-left:auto;display:flex;gap:2.4mm;flex:0 0 auto;font-size:7.2pt;color:var(--grey);white-space:nowrap}
+
+.box{border:.7pt solid var(--line);background:var(--card);padding:2.4mm 3mm;margin-top:2.4mm}
+.box.alert{border-color:var(--red);background:#F7EEEA}
+.box.alert .bt{color:var(--red)}
+.bt{font-size:8.6pt;letter-spacing:.02em}
+.bb{font-size:7.6pt;line-height:1.5;margin-top:1.2mm;color:var(--ink2)}
+
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:2.4mm}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.2mm}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8mm}
+
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:7.2pt;margin-top:1.6mm}
+th{text-align:left;font-weight:400;color:var(--accent);font-size:6.9pt;
+   border-bottom:.5pt solid var(--line);padding:1mm .8mm .8mm 0}
+td{border-bottom:.4pt dotted var(--line2);padding:1.1mm .8mm 1mm 0;
+   color:var(--ink2);vertical-align:top;line-height:1.4}
+td.b{color:var(--ink)}
+
+.wline{height:6.2mm;border-bottom:.5pt solid var(--line)}
+.wlines .wline:first-child{margin-top:1mm}
+
+/* 数字填空格 */
+.num{display:inline-block;min-width:9mm;border-bottom:.5pt solid var(--line);text-align:center;margin:0 1mm}
+
+/* 打勾小格阵（66 天 / 30 格 / 4×7） */
+.grid{display:grid;gap:1mm;margin-top:1.4mm}
+.cell{height:5.4mm;border:.4pt solid var(--line);background:#fff}
+
+.kick{margin-top:auto;padding-top:2mm;border-top:1.1pt solid var(--accent);flex:0 0 auto}
+.kick p{font-size:9.8pt;color:var(--accent);line-height:1.45}
+.kick .why{font-size:7.4pt;color:var(--grey);margin-top:1mm;line-height:1.45;font-family:var(--song)}
+
+.foot{margin-top:1.6mm;display:flex;justify-content:space-between;gap:4mm;
+      font-size:6.4pt;color:var(--grey2);line-height:1.45;flex:0 0 auto}
+.foot .r{text-align:right;white-space:nowrap}
+
+@media screen and (max-width:780px){
+  .sheet{width:100%;height:auto;padding:6mm 5mm}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  h1{font-size:26px}
+  body{font-size:14px}
+  .row{font-size:13px}
+  table{font-size:12px}
+  .lead{font-size:14px}
+  .sub{font-size:13px}
+  .bb{font-size:13px}
+}
+
+@page{size:A4;margin:0}
+h1,.bt,.sech .t,th,td.b,b,strong,.row b,.kick p{font-family:"SimHei","STHeiti",sans-serif!important;font-weight:400!important;letter-spacing:.01em}
+h1{letter-spacing:.06em!important}
