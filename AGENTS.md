@@ -10,19 +10,19 @@
 
 以下字样一律不得出现，任何页面、任何位置：
 
-- 某某机构 / 某某机构 / 某某机构 / 某某技术部门 / 某某研究部门
-- 轻松陪娃用 AI（该名称与题库已整体迁至 `chenmingshijie/k12-kg-viz`，本仓与之无关）
+- 雇主机构名（集团 / 学校 / 内部产品 / 技术部门 / 某某研究部门，一律不写具体名称）
+- 上一版的产品旧名（该名称与题库已整体迁至 `chenmingshijie/k12-kg-viz`，本仓与之无关）
 - 任何雇主、学校、集团、部门名称
 
 **提交前必须跑一次扫描，三处全部 0 命中才允许 commit 与 push：**
 
 ```
-python E:\work\_scan3.py
+python E:\work\_工具\_scan3.py
 ```
 
-扫的是 `E:\github\family-ai-literacy`、同步盘 `1129发布版`、`E:\work\family-ai-literacy\01_源与构建\发布版_20261129`。
+扫的是 `E:\github\family-ai-literacy`、同步盘 `1129发布版`、`E:\work\03_家庭素养路线图\01_源与构建\发布版_20261129`。
 
-历史存证允许带旧名，但只能待在：`E:\work\family-ai-literacy\05_归档\` 与 `E:\BaiduSyncdisk\AI素养赋能培训课程\_归档_旧件_20261129\`。这两个位置不进 git、不进发布包、不发给任何人。
+历史存证允许带旧名，但只能待在：`E:\work\03_家庭素养路线图\05_归档\` 与 `E:\BaiduSyncdisk\AI素养赋能培训课程\_归档_旧件_20261129\`。这两个位置不进 git、不进发布包、不发给任何人。
 
 ## 二、编号两段制
 
@@ -47,9 +47,9 @@ python E:\work\_scan3.py
 
 ## 五、构建链
 
-- 卡面：`E:\work\family-ai-literacy\02_卡面_FL\`（`_cards_FL.css` + `build_fl_1.py` / `build_fl_2.py` + `render_pdf.py`）
-- 路线图与总表：`E:\work\family-ai-literacy\04_设计与文档\路线图\`
-- 导读：`E:\work\family-ai-literacy\04_设计与文档\_build_daodu.py`（md → HTML → PDF，playwright + msedge）
+- 卡面：`E:\work\03_家庭素养路线图\02_卡面_FL\`（`_cards_FL.css` + `build_fl_1.py` / `build_fl_2.py` + `render_pdf.py`）
+- 路线图与总表：`E:\work\03_家庭素养路线图\04_设计与文档\路线图\`
+- 导读：`E:\work\03_家庭素养路线图\04_设计与文档\_build_daodu.py`（md → HTML → PDF，playwright + msedge）
 - 讲义 PPT / 讲师手册 docx：改源后必须用 Word / PowerPoint 重导 PDF，PDF 不能单独改
 
 ## 六、Windows 环境注意
