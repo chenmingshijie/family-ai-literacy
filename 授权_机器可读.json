@@ -1,0 +1,114 @@
+{
+  "title": "家庭 AI 素养形成路线图（四站 · 十一张 FL 工具卡与讲义）",
+  "series": "家庭博弈学丛书 04 册",
+  "version": "2026-12",
+  "released": "2026-12-13",
+  "copyright_holder": "破壁小海马",
+  "publisher_label": "宸铭视界（微信公众号名称，发行方标识；不进作品署名）",
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "name_zh": "知识共享 署名—非商业性使用—相同方式共享 4.0 国际",
+    "legal_text_file": "LICENSE",
+    "legal_text_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
+    "legal_text_url_zh": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans",
+    "deed_url_zh": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+    "plain_language_zh": "中文授权说明.md",
+    "code_license_file": "LICENSE-CODE",
+    "code_license_spdx": "MIT"
+  },
+  "covered_scope": [
+    "十一张 FL 工具卡（FL01–FL11，PDF 与 HTML 版面）",
+    "四站讲义（17 份）",
+    "第四站六讲",
+    "工具卡使用总表、四站路线图",
+    "网页版站点与页面文案",
+    "六讲工具五张合并本（批量印用）与 A4 封套",
+    "四站导读四篇（FL 版、家长版 HTML 与 PDF）",
+    "家长对齐会（0-1）、换入口 15 分钟开场稿（0-2B）"
+  ],
+  "excluded_from_license": {
+    "item": "丛书其他册次（01 底层理论、02《AI 时代的家庭博弈》、03《全面松绑》）的正文、工具卡与书稿",
+    "status": "不在本仓、不在本授权范围内，须另行授权",
+    "reason": "各册独立管理授权，避免跨册口径混用",
+    "allowed": [
+      "原文转发",
+      "引用并署名"
+    ],
+    "not_allowed": [
+      "改编",
+      "演绎",
+      "拆分重排",
+      "用于商业用途"
+    ]
+  },
+  "permissions": [
+    "复制与分发（整包或单张，线上或打印）",
+    "修改、改编、重新编排",
+    "家庭自用、非营利学校与班级的家长会、社区、教师教研"
+  ],
+  "conditions": [
+    "署名：破壁小海马，并注明来源链接（作品层不含「宸铭视界」）",
+    "非商业：不得用于直接或间接获利",
+    "相同方式共享：改编件对外发布须采用同一协议",
+    "注明是否修改"
+  ],
+  "prohibited": [
+    "付费课程、训练营、打卡返现、知识付费专栏、付费社群",
+    "作为赠品引流（买课送卡）或招生素材",
+    "打包进 App、SaaS、教辅、出版物的收费部分",
+    "在卡面或页面上挂广告、导流至付费社群",
+    "机构用于对外收费服务或招生（需另行授权）",
+    "暗示作者为他人或机构背书",
+    "以本内容为名采集、留存、转卖学生或家长个人信息，或用于训练对外服务的模型",
+    "将「宸铭视界」「破壁小海马」「家庭 AI 素养形成路线图」用作机构名、课程名、产品名"
+  ],
+  "commercial_test": {
+    "rule": "判断是否商业使用，看本内容主要为谁的利益服务，而非是否直接收费。",
+    "basis": "CC BY-NC-SA 4.0 第 1(i) 条：not primarily intended for or directed towards commercial advantage or monetary compensation",
+    "example": "不收费、但用于为收费产品导流的页面，仍属商业使用。"
+  },
+  "enforcement": {
+    "rule": "违反任一条件，授权自动终止。",
+    "basis": "CC BY-NC-SA 4.0 第 6(a) 条",
+    "cure_period_days": 0,
+    "note": "公众许可不设整改期；付费商业授权设 30 日整改期，见 COMMERCIAL-LICENSE.md。"
+  },
+  "commercial_license": {
+    "available": true,
+    "separate_terms_file": "COMMERCIAL-LICENSE.md",
+    "sa_waiver": true,
+    "sa_waiver_text": "商业授权由版权人另行给出，不受本协议「相同方式共享（SA）」约束：付费取得授权后可做定制，并保留改编成果不公开。该豁免仅对已取得书面授权的一方生效，不改变本内容对公众的开放状态。",
+    "nc_waiver": true,
+    "pricing": "面议：按用途、范围与规模定价，签署时以附件《报价与付款计划》列明",
+    "governing_law": "中华人民共和国法律",
+    "dispute": "先协商；不成的，提交授权方住所地（深圳市）有管辖权的人民法院",
+    "contact": {
+      "channel": "微信公众号「宸铭视界」后台留言",
+      "required_info": [
+        "谁用",
+        "用在哪",
+        "多少人",
+        "收不收费",
+        "用多久"
+      ]
+    }
+  },
+  "disclaimer": {
+    "zh": "本内容为家庭教育结构自查工具，不是临床心理测评，不具诊断效力，无法律效力。涉及未成年人心理危机、成瘾、家暴、监护争议的，请交由专业人士与法定机构处置。",
+    "ai_scope": "本内容不替代教师、医生、律师的判断，不采集未成年人个人信息，不做自动化评价或画像。",
+    "scope": [
+      "十一张 FL 工具卡",
+      "四站讲义",
+      "第四站六讲",
+      "工具卡使用总表",
+      "站点文案",
+      "讲座材料"
+    ]
+  },
+  "attribution_template_zh": "本页内容来自《家庭 AI 素养形成路线图》（作者：破壁小海马），依 CC BY-NC-SA 4.0 许可使用，已作修改（说明改了什么）。原文：https://github.com/chenmingshijie/family-ai-literacy",
+  "machine_readable_generated": "2026-12-19",
+  "nonprofit_boundary": {
+    "rule": "「学校可用」只指非营利的教学与家长会场景。营利性机构（含民办学校、培训机构、付费社群）用于招生、收费服务、产品交付，属商业使用，须先取得商业授权。",
+    "reason": "与 prohibited 中「机构用于对外收费服务或招生（需另行授权）」同一口径，避免同一问题在不同文件里给出不同答案。"
+  }
+}

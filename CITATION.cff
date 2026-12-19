@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "如果要引用这套路线图与工具卡，请使用下面的格式。"
+title: "家庭 AI 素养形成路线图（四站 · 十一张 FL 工具卡与讲义）"
+abstract: >-
+  家庭博弈学丛书 04 册。四站结构——看见、先立你的、上手、成章，配十一张 A4 工具卡（FL01–FL11）
+  与十七份讲义。不教孩子"用 AI"，先帮家长把自己那一关立起来：看见变化、立自己的尺、亲手做一次、
+  写成自家的章程。全部内容免费下载、免费打印。
+type: book
+authors:
+  - name: "破壁小海马"
+version: "2026-12"
+date-released: "2026-12-13"
+license: CC-BY-NC-SA-4.0
+url: "https://chenmingshijie.github.io/family-ai-literacy/"
+repository-code: "https://github.com/chenmingshijie/family-ai-literacy"
+keywords:
+  - 家庭 AI 素养
+  - 家庭教育
+  - 亲子沟通
+  - 工具卡
+  - AI 素养路线图
+  - family AI literacy
