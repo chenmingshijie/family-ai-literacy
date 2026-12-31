@@ -12,12 +12,11 @@
 
 出品：**宸铭视界 · 破壁小海马** ｜ 2026-12
 
-> **两处都能下**
+> **下载**
 >
-> · Gitee：https://gitee.com/chenmingshijie/family-ai-literacy
 > · GitHub：https://github.com/chenmingshijie/family-ai-literacy
 >
-> 配套：[《AI 时代的家庭博弈：开始松绑》](https://github.com/chenmingshijie/family-game-theory) ｜ [Gitee 镜像](https://gitee.com/chenmingshijie/family-game-theory)
+> 配套：[《AI 时代的家庭博弈：开始松绑》](https://github.com/chenmingshijie/family-game-theory)
 
 **全部免费**：不注册、不付费、不留手机号、不收集孩子信息。文件谁都能拿——**我们收的只有"交付"，不收内容**（进校讲课、按学校要求改版、批量印刷、验收），内容本身永久免费。
 
